@@ -5,4 +5,4 @@ I have build an interactive Power BI dashboard designed to track and analyze HR 
 - <a href="https://github.com/Lakshyaagag/Data-Analysis-Dashboard-Power-BI/blob/main/Hr%20Analytics%20Dashboard.pbit">Dataset</a>
 
 # Preview
-<img width="1167" height="475" alt="Data analysis dashboard" src="https://github.com/user-attachments/assets/b044e69a-03c0-4b27-9ab1-4e824f855040" />
+<img width="1292" height="748" alt="Dashbooard" src="https://github.com/user-attachments/assets/06dd920c-83a3-463a-91a9-4ab9146d3cd7" />
